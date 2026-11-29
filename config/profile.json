@@ -1,0 +1,12 @@
+{
+  "project": "HOOD",
+  "version": "v1.8.1",
+  "platform": "Windows 10 / Windows 11 (x64)",
+  "buildId": "efa802df",
+  "settings": {
+    "highDpi": true,
+    "targetRefreshHz": 144,
+    "autoBackup": true,
+    "portableMode": true
+  }
+}
