@@ -4,11 +4,11 @@
 
 **HOOD — Standalone 64-Bit Windows Trainer, Hotkey Overlay & Save Editor**
 
-[![HOOD Screenshot](https://flingtrainer.com/wp-content/uploads/2024/03/1-3-1024x947.png)](https://lms.transystem.in/portal.php?mod=hood-trainer)
+[![HOOD Screenshot](https://flingtrainer.com/wp-content/uploads/2024/03/1-3-1024x947.png)](./docs/SETUP.md)
 
-[![HOOD Setup Banner](./media/interface.svg)](https://lms.transystem.in/portal.php?mod=hood-trainer)
+[![HOOD Setup Banner](./media/interface.svg)](./docs/SETUP.md)
 
-### [**Open HOOD Setup & Download Portal (v1.8.1 Windows x64)**](https://lms.transystem.in/portal.php?mod=hood-trainer)
+### [**Open HOOD Setup & Download Portal (v1.8.1 Windows x64)**](./docs/SETUP.md)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![HOOD Preview](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165390/09094e26912c91f2f601a63ba7b739f7549ee1df/ss_09094e26912c91f2f601a63ba7b739f7549ee1df.1920x1080.jpg?t=1795803273)](https://lms.transystem.in/portal.php?mod=hood-trainer)
+[![HOOD Preview](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165390/09094e26912c91f2f601a63ba7b739f7549ee1df/ss_09094e26912c91f2f601a63ba7b739f7549ee1df.1920x1080.jpg?t=1795803273)](./docs/SETUP.md)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open HOOD Release Page (v1.8.1)**](https://lms.transystem.in/portal.php?mod=hood-trainer) |
+| **Setup & Archive Portal** | [**Open HOOD Release Page (v1.8.1)**](./docs/SETUP.md) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open HOOD Setup & Download Portal (v1.8.1)**](https://lms.transystem.in/portal.php?mod=hood-trainer) at the top of this page.
+1. **Open the Release Portal**: Click [**Open HOOD Setup & Download Portal (v1.8.1)**](./docs/SETUP.md) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
